@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5.3</title>
+
+    <style>
+        /* 1. List Format */
+        .mall {
+            font-weight: bold;
+            line-height: 27px;
+        }
+
+        /* 2. Time Table */
+        .timetable {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        .timetable .content {
+            display: inline-block;
+            text-align: left;
+        }
+
+        .timetable table {
+            font-size: 12px;
+        }
+
+        .timetable th {
+            background-color: #FFCC99;
+            border: 1px solid #000000;
+            padding: 5px 3px;
+        }
+
+        .timetable td {
+            padding: 5px 3px;
+            text-align: center;
+        }
+
+        .blue {
+            background-color: #0033CC;
+            color: #FFFFFF;
+        }
+
+        .red {
+            background-color: #FF0000;
+            color: #FFFFFF;
+        }
+
+        .cyan {
+            background-color: #00FFFF;
+            color: #000000;
+        }
+
+        .brown {
+            background-color: #804040;
+            color: #FFFFFF;
+        }
+
+        .purple {
+            background-color: #8000FF;
+            color: #FFFFFF;
+        }
+
+        .legend {
+            margin-top: 26px;
+            padding-left: 13px;
+            font-size: 13px;
+            line-height: 21px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav aria-label="Assignment navigation">
+        <a href="index.html">Assignment 5.1</a> |
+        <a href="index2.html">Assignment 5.2</a> |
+        <a href="index3.html">Assignment 5.3</a> |
+        <a href="world.html">Assignment 5.4</a>
+        (<a href="world.html">world</a>,
+        <a href="north-america.html">north-america</a>,
+        <a href="south-america.html">south-america</a>,
+        <a href="europe.html">europe</a>,
+        <a href="africa.html">africa</a>,
+        <a href="asia.html">asia</a>)
+    </nav>
+
+    <hr>
+
+    <!-- 1. List Format -->
+    <h4>Himalaya Mall</h4>
+    <ol type="A" class="mall">
+        <li>Ground Floor
+            <ol>
+                <li>Bigbazzar
+                    <ol type="a">
+                        <li>FoodBazar</li>
+                        <li>MobileBazar
+                            <ol>
+                                <li>Instrument</li>
+                                <li>Repairing</li>
+                            </ol>
+                        </li>
+                        <li>ClothsBazar</li>
+                        <li>FurnitureBazar</li>
+                    </ol>
+                </li>
+                <li>Dollar Shop</li>
+            </ol>
+        </li>
+        <li>First Floor
+            <ol>
+                <li>Pantaloons</li>
+                <li>TATA</li>
+                <li>Siyaram
+                    <ol type="i">
+                        <li>Women's ware</li>
+                        <li>Men's ware</li>
+                    </ol>
+                </li>
+            </ol>
+        </li>
+        <li>Second Floor
+            <ol>
+                <li>Sankalp</li>
+                <li>Coconut</li>
+                <li>Toxic
+                    <ol type="A">
+                        <li>Dance floor</li>
+                        <li>Cyclone</li>
+                    </ol>
+                </li>
+                <li>Yash Cybercafe</li>
+            </ol>
+        </li>
+        <li>Third Floor
+            <ol>
+                <li>Sankalp
+                    <ol>
+                        <li>Screen 1<sup>st</sup></li>
+                        <li>Screen 2<sup>nd</sup></li>
+                    </ol>
+                </li>
+            </ol>
+        </li>
+    </ol>
+
+    <hr>
+
+    <!-- 2. Time Table -->
+    <div class="timetable">
+        <h2>Computer University</h2>
+        <h3>Time Table for First Year Students</h3>
+
+        <div class="content">
+            <table border="1" cellspacing="2" cellpadding="5">
+                <tr>
+                    <th>Day</th>
+                    <th>8:00-8:45</th>
+                    <th>8:45-9:30</th>
+                    <th>9:30-10:15</th>
+                    <th>10:15-11:00</th>
+                    <th>11:00-11:45</th>
+                    <th>11:45-1:00</th>
+                    <th>1:00-1:45</th>
+                    <th>1:45-2:30</th>
+                </tr>
+                <tr>
+                    <td class="blue">Monday</td>
+                    <td class="blue" colspan="2">101</td>
+                    <td class="red" colspan="2">English</td>
+                    <td class="cyan">lunch</td>
+                    <td class="brown" colspan="2">Maths</td>
+                    <td class="purple">Myanmar</td>
+                </tr>
+                <tr>
+                    <td class="blue">Tuesday</td>
+                    <td class="blue" rowspan="2">102</td>
+                    <td class="brown" colspan="2">Maths</td>
+                    <td class="purple">Myanmar</td>
+                    <td class="cyan">lunch</td>
+                    <td class="blue" colspan="2">103</td>
+                    <td class="blue">104</td>
+                </tr>
+                <tr>
+                    <td class="blue">Wednesday</td>
+                    <td class="red">English</td>
+                    <td class="blue" colspan="2">101</td>
+                    <td class="cyan">lunch</td>
+                    <td class="blue" colspan="2">104</td>
+                    <td class="red">English</td>
+                </tr>
+                <tr>
+                    <td class="blue">Thursday</td>
+                    <td class="purple" rowspan="2">Myanmar</td>
+                    <td class="blue" colspan="2">103</td>
+                    <td class="blue">Lab</td>
+                    <td class="cyan">lunch</td>
+                    <td class="blue" colspan="2">102</td>
+                    <td class="red">English</td>
+                </tr>
+                <tr>
+                    <td class="blue">Friday</td>
+                    <td class="blue">104</td>
+                    <td class="blue" colspan="2">Lab</td>
+                    <td class="cyan">lunch</td>
+                    <td class="blue" colspan="2">101</td>
+                    <td class="blue">103</td>
+                </tr>
+            </table>
+
+            <div class="legend">
+                101 - Introduction to Computer System (Daw Myo Myo)<br>
+                102 - Digital (Daw Nilar)<br>
+                103 - Information Systems (U Naing Win)<br>
+                104 - Computer Programming (U Mg Mg)<br>
+                Myanmar (Daw Win Win)<br>
+                English (Daw Soe Soe)<br>
+                Maths (Daw Ei Mon)
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

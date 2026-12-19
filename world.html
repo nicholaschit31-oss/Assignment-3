@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Map for image map</title>
+
+    <style>
+        body {
+            margin: 15px;
+            background-color: #FFFFFF;
+            color: #000000;
+            font-family: Tahoma, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 27px;
+        }
+
+        h1 {
+            margin: 29px 0 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            line-height: 37px;
+            font-weight: bold;
+        }
+
+        p {
+            margin: 16px 0;
+        }
+
+        img {
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <nav aria-label="Assignment navigation">
+        <a href="index.html">Assignment 5.1</a> |
+        <a href="index2.html">Assignment 5.2</a> |
+        <a href="index3.html">Assignment 5.3</a> |
+        <a href="world.html">Assignment 5.4</a>
+        (<a href="world.html">world</a>,
+        <a href="north-america.html">north-america</a>,
+        <a href="south-america.html">south-america</a>,
+        <a href="europe.html">europe</a>,
+        <a href="africa.html">africa</a>,
+        <a href="asia.html">asia</a>)
+    </nav>
+
+    <hr>
+
+    <h1>World Map</h1>
+
+    <p>
+        A world map is a map of most or all of the surface of the Earth. World maps form a
+        distinctive category of maps due to the problem of projection. Maps by necessity
+        distort the presentation of the earth's surface. These distortions reach extremes in
+        a world map. The many ways of projecting the earth reflect diverse technical and
+        aesthetic goals for world maps
+    </p>
+
+    <img src="world-map.png" width="285" height="177" alt="World Map" usemap="#worldmap">
+
+    <map name="worldmap">
+        <area shape="poly" coords="3,35 8,31 18,29 30,25 42,21 55,15 70,11 88,10 102,10 110,8 122,11 122,22 117,31 110,36 105,41 96,43 91,47 87,52 82,54 80,60 86,63 82,68 78,73 72,77 70,82 74,87 77,91 75,94 70,94 64,91 58,87 51,83 46,76 42,70 37,64 30,60 20,54 13,48 7,44 3,40"
+            href="north-america.html" alt="North America" title="North America">
+        <area shape="poly" coords="76,95 84,92 93,92 100,95 104,100 106,106 104,114 100,122 95,128 90,136 86,142 83,148 80,152 76,148 74,140 71,132 69,124 66,116 65,108 68,100 72,97"
+            href="south-america.html" alt="South America" title="South America">
+        <area shape="poly" coords="124,48 126,43 131,41 136,37 141,32 148,27 156,24 164,26 170,31 176,36 178,42 178,48 174,54 170,60 167,65 164,71 160,72 157,68 153,68 150,64 145,66 140,67 135,65 131,61 126,58 123,54"
+            href="europe.html" alt="Europe" title="Europe">
+        <area shape="poly" coords="118,74 126,69 140,68 155,69 168,70 178,73 183,78 184,86 190,92 196,100 192,106 184,104 180,110 176,118 170,125 162,132 156,134 150,130 146,124 142,116 140,108 136,102 128,98 120,92 116,86 116,80"
+            href="africa.html" alt="Africa" title="Africa">
+        <area shape="poly" coords="189,112 194,110 197,116 196,124 191,128 188,122"
+            href="africa.html" alt="Madagascar" title="Africa">
+        <area shape="poly" coords="172,40 178,33 190,26 204,21 220,18 236,20 250,23 265,27 277,32 283,38 281,45 272,48 266,54 262,59 268,62 266,70 260,76 255,82 250,88 245,94 240,98 248,102 252,108 246,114 238,114 232,110 228,104 222,102 218,108 212,110 206,104 200,100 196,92 190,88 184,92 178,90 174,82 172,74 170,66 168,56 170,48"
+            href="asia.html" alt="Asia" title="Asia">
+        <area shape="poly" coords="259,62 264,60 267,66 264,74 259,78 256,72 258,66"
+            href="asia.html" alt="Japan" title="Asia">
+    </map>
+</body>
+
+</html>

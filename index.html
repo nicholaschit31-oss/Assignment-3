@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+</head>
+
+<body>
+    <nav aria-label="Assignment navigation">
+        <a href="index.html">Assignment 5.1</a> |
+        <a href="index2.html">Assignment 5.2</a> |
+        <a href="index3.html">Assignment 5.3</a> |
+        <a href="world.html">Assignment 5.4</a>
+        (<a href="world.html">world</a>,
+        <a href="north-america.html">north-america</a>,
+        <a href="south-america.html">south-america</a>,
+        <a href="europe.html">europe</a>,
+        <a href="africa.html">africa</a>,
+        <a href="asia.html">asia</a>)
+    </nav>
+
+    <hr>
+
+    <h1>Register - Create Account</h1>
+
+    <form action="#">
+        <p>
+            <label for="username" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Your Name
+            </label>
+            <input type="text" id="username" name="username" style="width: 265px;" required>
+        </p>
+
+        <p>
+            <label for="email" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>E-Mail ID
+            </label>
+            <input type="email" id="email" name="email" style="width: 385px;" required>
+        </p>
+
+        <p>
+            <label for="alternate_email" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Alternate <span style="white-space: nowrap;">E-Mail ID</span>
+            </label>
+            <input type="email" id="alternate_email" name="alternate_email" style="width: 385px;" required>
+        </p>
+
+        <p>
+            <span style="display: inline-block; width: 118px;"></span>
+            Country Code &nbsp;-&nbsp; City Code &nbsp;-&nbsp; Phone Number
+        </p>
+
+        <p>
+            <label for="phone_country" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                Your Phone
+            </label>
+            <input type="tel" id="phone_country" name="phone_country" style="width: 95px;">
+            &nbsp;-&nbsp;
+            <input type="tel" id="phone_city" name="phone_city" aria-label="City Code" style="width: 85px;">
+            &nbsp;-&nbsp;
+            <input type="tel" id="phone_number" name="phone_number" aria-label="Phone Number" style="width: 170px;">
+        </p>
+
+        <p>
+            <label for="mobile" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                Mobile Phone
+            </label>
+            <input type="tel" id="mobile" name="mobile" style="width: 265px;">
+        </p>
+
+        <p>
+            <label for="address" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right; vertical-align: top;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Your Postal Address
+            </label>
+            <textarea id="address" name="address" rows="4" cols="48" style="width: 385px; height: 82px;" required></textarea>
+        </p>
+
+        <p>
+            <label for="country" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Country
+            </label>
+            <select id="country" name="country" required>
+                <option value="">----------Select One----------</option>
+                <option value="India">India</option>
+                <option value="United States">United States</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+                <option value="Germany">Germany</option>
+                <option value="France">France</option>
+                <option value="Japan">Japan</option>
+                <option value="Singapore">Singapore</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="password" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Password
+            </label>
+            <input type="password" id="password" name="password" style="width: 205px;" required>
+        </p>
+
+        <p>
+            <label for="re_password" style="display: inline-block; width: 110px; padding-right: 8px; text-align: right;">
+                <span style="color: red;" class="asterisk" aria-hidden="true">*</span>Re - Enter Password
+            </label>
+            <input type="password" id="re_password" name="re_password" style="width: 205px;" required>
+        </p>
+
+        <p>
+            <span style="display: inline-block; width: 118px;"></span>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I accept the</label> <a href="#"><b>Terms of Use</b></a>
+        </p>
+
+        <p>
+            <span style="display: inline-block; width: 118px;"></span>
+            <input type="submit" value="Continue >>">
+            <input type="reset" value="Reset" style="margin-left: 14px;">
+        </p>
+    </form>
+</body>
+
+</html>
